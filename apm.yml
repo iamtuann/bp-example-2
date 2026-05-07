@@ -1,0 +1,10 @@
+name: bp-example-2
+bpId: bp1
+version: 1.0.0
+description: APM project for bp-example-2
+author: dung.tuan2
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
